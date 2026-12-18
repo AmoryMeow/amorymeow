@@ -4,7 +4,7 @@
   Frontend developer based in Belgrade. I enjoy turning complex business logic into simple, accessible interfaces, and I'm growing toward full-stack.
 </p>
 
-<<h4 align="left">Tech stack:</h4>
+<h4 align="left">Tech stack:</h4>
 <p align="left">
   <b>Frontend:</b> TypeScript, JavaScript (ESNext), React, Next.js, React Query, React Aria, RxJS, Material UI, Tailwind CSS, Emotion, CSS Modules, HTML5, CSS3, SCSS<br/>
   <b>Mobile:</b> React Native, Expo<br/>
